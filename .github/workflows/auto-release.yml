@@ -1,0 +1,29 @@
+name: 데이터 바뀌면 새 판 자동 발행
+
+# data/ 가 바뀐 커밋이 main 에 올라오면 다음 판(v1.0.1 …)을 자동 발행합니다.
+# 연결된 Zenodo 가 이 Release 를 받아 새 버전 DOI 를 발급합니다(통합 DOI 10.5281/zenodo.24752533 은 그대로).
+on:
+  push:
+    branches: [main]
+    paths: ["data/**"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: 다음 판 번호 정하고 발행
+        run: |
+          LAST=$(gh release list --limit 50 --json tagName --jq '[.[].tagName | select(test("^v[0-9]+\\.[0-9]+\\.[0-9]+$"))] | sort_by(ltrimstr("v") | split(".") | map(tonumber)) | last // "v1.0.0"')
+          IFS=. read -r MA MI PA <<< "${LAST#v}"
+          TAG="v${MA}.${MI}.$((PA+1))"
+          CHANGED=$(git diff --name-only HEAD~1 HEAD -- data | sed 's/^/- /')
+          (cd data && zip -q -r "../korea-family-criminal-law-data-${TAG}.zip" .)
+          printf '데이터 갱신판입니다.\n\n바뀐 파일:\n%s\n\n커밋 메시지: %s\n\n관리: 최염 변호사 (BK법률사무소) · https://www.haedaplaw.com\n라이선스: CC BY 4.0. 일반적인 법률 정보이며 구체적인 사건에 대한 법률 자문이 아닙니다.\n' \
+            "$CHANGED" "$(git log -1 --format=%s)" > notes.md
+          gh release create "$TAG" "korea-family-criminal-law-data-${TAG}.zip" --target "$GITHUB_SHA" --title "데이터 ${TAG}" --notes-file notes.md --latest
