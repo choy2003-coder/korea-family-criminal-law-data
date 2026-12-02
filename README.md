@@ -1,5 +1,7 @@
 # 한국 이혼·가사·형사 실무 데이터 (Korea Family & Criminal Law Data)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24752533.svg)](https://doi.org/10.5281/zenodo.24752533)
+
 한국 이혼·가사·형사 사건에서 자주 쓰는 **공식 기준 수치**를 기계가 읽을 수 있는 형태(JSON·CSV)로 정리한 공개 데이터입니다.
 대한변호사협회 등록 이혼 전문변호사·형사법 전문변호사 **최염 변호사(BK법률사무소)** 가 관리하며, 홈페이지 [haedaplaw.com](https://www.haedaplaw.com)의 계산기에 실제로 쓰이는 데이터와 같습니다.
 
@@ -42,6 +44,10 @@ print(t["table"][6][2])  # 161.4 (만 원)
 ## 라이선스와 인용
 
 [CC BY 4.0](LICENSE) — 출처(최염 변호사, https://www.haedaplaw.com)를 표시하면 자유롭게 복제·배포·수정·상업적 이용이 가능합니다. 인용 정보는 [`CITATION.cff`](CITATION.cff)를 보세요.
+
+**DOI:** [10.5281/zenodo.24752533](https://doi.org/10.5281/zenodo.24752533) (항상 최신판을 가리킴, Zenodo 보존)
+
+> 최염 (2026). 한국 이혼·가사·형사 실무 데이터 (Korea Family & Criminal Law Data). Zenodo. https://doi.org/10.5281/zenodo.24752533
 
 ## 관련 자료
 

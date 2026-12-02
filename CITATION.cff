@@ -10,6 +10,8 @@ authors:
     orcid: "https://orcid.org/0009-0007-4254-4507"
     website: "https://www.haedaplaw.com/lawyer/"
 license: CC-BY-4.0
+doi: "10.5281/zenodo.24752533"
+version: "1.0.0"
 url: "https://www.haedaplaw.com"
 repository: "https://github.com/choy2003-coder/korea-family-criminal-law-data"
 date-released: 2026-12-02
