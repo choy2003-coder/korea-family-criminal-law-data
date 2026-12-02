@@ -1,24 +1,23 @@
 name: 데이터 판 발행
 
-# v1.0.0 같은 태그를 올리면 GitHub Release 를 만들고, 연결된 Zenodo 가 DOI 를 발급합니다.
+# GitHub에서 Release(v1.0.0 등)를 발행하면 data/ 묶음 zip을 첨부합니다.
+# 같은 Release를 연결된 Zenodo가 받아 DOI를 발급합니다.
 on:
-  push:
-    tags: ["v*"]
+  release:
+    types: [published]
 
 permissions:
   contents: write
 
 jobs:
-  release:
+  attach:
     runs-on: ubuntu-latest
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
-      - name: Release 만들기
+      - name: 데이터 zip 첨부
         run: |
-          TAG="${GITHUB_REF_NAME}"
-          MSG=$(git tag -l --format='%(contents)' "$TAG")
-          [ -z "$MSG" ] && MSG="데이터 ${TAG}"
+          TAG="${{ github.event.release.tag_name }}"
           (cd data && zip -q -r "../korea-family-criminal-law-data-${TAG}.zip" .)
-          gh release create "$TAG" "korea-family-criminal-law-data-${TAG}.zip" --title "데이터 ${TAG}" --notes "$MSG" --latest
+          gh release upload "$TAG" "korea-family-criminal-law-data-${TAG}.zip" --clobber
