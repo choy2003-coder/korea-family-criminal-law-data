@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "이 데이터를 사용하면 아래와 같이 인용해 주세요. If you use this data, please cite it as below."
+title: "한국 이혼·가사·형사 실무 데이터 (Korea Family & Criminal Law Data)"
+type: dataset
+authors:
+  - family-names: "Choi"
+    given-names: "Yeom"
+    alias: "최염"
+    affiliation: "BK법률사무소 (BK Law Office)"
+    orcid: "https://orcid.org/0009-0007-4254-4507"
+    website: "https://www.haedaplaw.com/lawyer/"
+license: CC-BY-4.0
+url: "https://www.haedaplaw.com"
+repository: "https://github.com/choy2003-coder/korea-family-criminal-law-data"
+date-released: 2026-12-02
+keywords:
+  - 양육비 산정기준표
+  - child support
+  - 법정 기한
+  - legal deadlines
+  - Korean family law
+  - Korean criminal procedure
