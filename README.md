@@ -3,7 +3,7 @@
 한국 이혼·가사·형사 사건에서 자주 쓰는 **공식 기준 수치**를 기계가 읽을 수 있는 형태(JSON·CSV)로 정리한 공개 데이터입니다.
 대한변호사협회 등록 이혼 전문변호사·형사법 전문변호사 **최염 변호사(BK법률사무소)** 가 관리하며, 홈페이지 [haedaplaw.com](https://www.haedaplaw.com)의 계산기에 실제로 쓰이는 데이터와 같습니다.
 
-> Machine-readable reference data for Korean family and criminal law practice: the Seoul Family Court child-support standard table (2021, in force since 2022-03-01), statutory filing deadlines, and Korean public-holiday rules used for deadline counting. Maintained by attorney Choi Yeom (BK Law Office, Seoul). License: CC BY 4.0.
+> Machine-readable reference data for Korean family and criminal law practice: the Seoul Family Court child-support standard table (2021, in force since 2022-03-01), statutory filing deadlines, and Korean public-holiday rules used for deadline counting. Maintained by attorney Choi Yum (BK Law Office, Seoul). License: CC BY 4.0.
 
 ## 파일
 
