@@ -1,0 +1,29 @@
+{
+  "title": "한국 이혼·가사·형사 실무 데이터 (Korea Family & Criminal Law Data)",
+  "upload_type": "dataset",
+  "description": "<p>대한변호사협회 등록 이혼 전문변호사·형사법 전문변호사 최염(BK법률사무소)이 관리하는 한국 가사·형사 실무 데이터입니다.</p><ul><li>서울가정법원 2021년 양육비 산정기준표(2022.3.1. 시행): 자녀 1인 월 표준양육비, 부모 합산소득 11구간 × 자녀 나이 6구간 (JSON·CSV)</li><li>이혼·가사·형사 절차의 주요 법정 기한과 근거 조문, 기간 계산 방법 (JSON)</li><li>기간 말일 계산에 쓰는 공휴일·대체공휴일 규칙 (JSON)</li></ul><p>같은 데이터로 만든 계산기: https://www.haedaplaw.com/tools/child-support-calculator/ , https://www.haedaplaw.com/tools/deadline-calculator/</p><p>Structured data on Korean family and criminal law practice: the 2021 Seoul Family Court child support standard table, statutory deadlines with legal bases, and holiday rules for deadline counting. Maintained by attorney Choi Yum (BK Law Office), certified specialist in divorce and criminal law by the Korean Bar Association.</p><p>이 자료는 일반적인 법률 정보이며 구체적인 사건에 대한 법률 자문이 아닙니다.</p>",
+  "creators": [
+    {
+      "name": "Choi, Yum",
+      "affiliation": "BK Law Office (BK법률사무소)",
+      "orcid": "0009-0007-4254-4507"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "kor",
+  "keywords": [
+    "양육비 산정기준표",
+    "child support guidelines",
+    "법정 기한",
+    "statutory deadlines",
+    "Korean family law",
+    "Korean criminal procedure",
+    "이혼",
+    "형사소송"
+  ],
+  "related_identifiers": [
+    {"identifier": "https://www.haedaplaw.com", "relation": "isDocumentedBy", "resource_type": "other"},
+    {"identifier": "https://github.com/choy2003-coder/korea-family-criminal-law-data", "relation": "isSupplementTo", "resource_type": "dataset"}
+  ]
+}
